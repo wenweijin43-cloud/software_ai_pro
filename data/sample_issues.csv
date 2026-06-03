@@ -1,0 +1,61 @@
+title,body,label
+"App crashes on startup","When I open the desktop app it immediately crashes with a segmentation fault after the splash screen.",bug
+"Login fails after password reset","After resetting my password the login form returns 500 and I cannot access my account.",bug
+"API returns wrong status code","The create user endpoint returns 200 even when the payload is invalid. It should return 400.",bug
+"Crash when uploading large file","Uploading a 2GB archive causes the server process to stop responding and then exit.",bug
+"Search results duplicate items","The search page shows the same repository several times when I filter by language.",bug
+"Markdown preview freezes","The preview panel freezes when the issue body contains a long fenced code block.",bug
+"Settings page does not save","Changing notification settings and clicking save shows success but the values revert after refresh.",bug
+"Broken link in documentation page","The link to the installation guide returns 404 from the help menu.",bug
+"Unexpected CUDA out of memory","Training crashes with RuntimeError CUDA out of memory even when batch size is set to one.",bug
+"Incorrect timezone conversion","Events created in UTC are displayed one day earlier for users in Asia timezones.",bug
+"Docker image fails to build","docker build fails at npm install with missing package lock error on a clean checkout.",bug
+"CSV import skips first row","The importer treats the first data row as a header even when header=false is configured.",bug
+"Dark mode text unreadable","Some labels on the profile page are black on a dark background.",bug
+"Notification email sent twice","Each comment triggers two identical email notifications for the same subscriber.",bug
+"Memory leak in worker","The background worker memory usage grows continuously while processing queued jobs.",bug
+"CLI exits with unicode error","Running the command on Windows with Chinese characters in the path raises UnicodeDecodeError.",bug
+"File watcher stops after rename","After renaming a watched file the live reload feature stops detecting any further changes.",bug
+"Pagination next button broken","The next button is disabled on page one although more results are available.",bug
+"Dependency conflict with sklearn","Installing the package upgrades numpy and breaks scikit-learn imports.",bug
+"Webhook signature validation fails","Valid GitHub webhook requests are rejected because the signature comparison uses the wrong secret.",bug
+"Add GitHub OAuth login","Please add GitHub OAuth so users can sign in without creating a separate password.",enhancement
+"Support exporting reports to PDF","It would be useful to export the analytics dashboard as a PDF file.",enhancement
+"Add dark mode toggle","Please provide a theme switcher so users can choose light or dark mode.",enhancement
+"Improve search filters","Add filters for label, author, state, and date range on the issue search page.",enhancement
+"Add bulk label editing","Maintainers should be able to select multiple issues and apply labels in one action.",enhancement
+"Support CSV and JSON export","The data export feature should allow both CSV and JSON formats.",enhancement
+"Add keyboard shortcuts","Please add shortcuts for save, search, next item, and previous item.",enhancement
+"Create REST API documentation","Generate OpenAPI docs for all public endpoints with examples.",enhancement
+"Add multi-language support","The UI should support English, Chinese, and Spanish translations.",enhancement
+"Improve onboarding flow","New users need a guided setup screen that explains repository connection steps.",enhancement
+"Support custom notification rules","Allow users to configure notification rules by repository, label, and priority.",enhancement
+"Add issue priority field","Please add low, medium, and high priority values to help triage issues.",enhancement
+"Improve model training speed","Can we add caching or parallel processing to reduce training time on large datasets?",enhancement
+"Support attachments in comments","Users should be able to attach screenshots and log files to issue comments.",enhancement
+"Add audit log page","Administrators need a page showing user actions, timestamps, and changed fields.",enhancement
+"Improve mobile layout","The issue detail screen should be easier to use on small screens.",enhancement
+"Add webhook retry policy","Failed webhook deliveries should be retried with exponential backoff.",enhancement
+"Support SSO for enterprise","Please add SAML or OIDC single sign-on support for enterprise teams.",enhancement
+"Add confusion matrix visualization","The training report should include a visual confusion matrix for the best model.",enhancement
+"Add command line prediction","A CLI command for predicting the label of a new issue would help automation.",enhancement
+"How do I configure the dataset path?","I want to train with my own CSV file. Which argument should I use for the data path?",question
+"Can this run without GPU?","Does the classifier require a GPU or can it run on a normal laptop CPU?",question
+"What labels are supported?","Are only bug, enhancement, and question supported or can I add custom labels?",question
+"How to change max features?","Where can I configure TF-IDF max_features to use 10000 terms?",question
+"Is body field required?","Some GitHub issues only have a title. Can the body column be empty?",question
+"How do I view the results?","After training finishes where are the metrics and plots saved?",question
+"Can I use real GitHub data?","What is the recommended way to replace the sample dataset with real GitHub issues?",question
+"How to start Streamlit?","Which command should I run to open the prediction web interface?",question
+"What does Macro-F1 mean?","Why does the report include Macro-F1 in addition to accuracy?",question
+"How are URLs handled?","Does the preprocessing remove links from issue descriptions?",question
+"Can I disable stop words?","Is there an option to keep English stop words during training?",question
+"How to save the best model?","Does the script automatically choose and save the best performing classifier?",question
+"Which model is selected?","How can I tell whether SVM or logistic regression was chosen as the best model?",question
+"Can predict.py show probabilities?","Does the command line tool print class probabilities like the Streamlit page?",question
+"How large should the dataset be?","Is sixty sample issues enough for a real project or only for demonstration?",question
+"How to install dependencies?","Should I use pip install -r requirements.txt before running training?",question
+"Can I add XGBoost?","Is it possible to add XGBoost or LightGBM as an optional model later?",question
+"How is markdown cleaned?","Will fenced code blocks, headings, and inline markdown be removed before TF-IDF?",question
+"Can I change test size?","Which parameter controls the train and test split ratio?",question
+"Where are model files stored?","After training where can I find best_model.joblib and vectorizer.joblib?",question

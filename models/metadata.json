@@ -1,0 +1,14 @@
+{
+  "best_model": "Multinomial Naive Bayes",
+  "labels": [
+    "bug",
+    "enhancement",
+    "question"
+  ],
+  "max_features": 5000,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "remove_stopwords": false
+}
